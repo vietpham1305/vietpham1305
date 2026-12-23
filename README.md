@@ -1,16 +1,24 @@
-## Hi there 👋
+# Phạm Quốc Việt – IT Student
 
-<!--
-**vietpham1305/vietpham1305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Xin chào! Mình là sinh viên ngành Công nghệ thông tin,
+lớp CNTT3-K67, Trường Đại học Giao thông vận tải.
 
-Here are some ideas to get you started:
+## Mục tiêu nghề nghiệp
+Mình định hướng trở thành Software Engineer,
+trước mắt tập trung vào Backend và Full-stack Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Kỹ năng đang học
+- Java / C#
+- HTML, CSS, JavaScript
+- SQL và cơ sở dữ liệu
+- REST API
+- Git và GitHub
+- Tiếng Anh chuyên ngành
+
+## Dự án
+Mình sẽ cập nhật các bài tập và dự án cá nhân
+trong quá trình học tập tại đây.
+
+## Định hướng phát triển
+Xây dựng nền tảng lập trình vững chắc,
+rèn luyện tư duy giải thuật và phát triển phần mềm.
